@@ -11,7 +11,7 @@ Currently, Qilin's toolbox includes not only a number of widely used method-leve
 In Qilin, context-sensitivity for a given analysis is defined by a set of three 
 *context-sensitivity-controlling (CSC)* parameters,  a context constructor, a context selector, and a heap abstractor, each of which can be instantiated to support different flavors (i.e., granularities) of context-sensitivity from the method level to the variable level. 
 
-Developers can implement their own context-sensitive pointer analyses in Qilin by either using a number of  [built-in instantiations](https://qilinpta.github.io/QilinCodeStructure.html#FMID_1858623953FM) or defining their own instantiations. 
+Developers can implement their own context-sensitive pointer analyses in Qilin by either using a number of  [built-in instantiations](https://qilinpta.github.io/Qilin/QilinCodeStructure.html#FMID_1858623953FM) or defining their own instantiations. 
 
 ### Qilin's solver 
 
