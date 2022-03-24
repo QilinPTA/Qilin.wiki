@@ -1,4 +1,4 @@
-On this page, we discuss how to write a new pointer analysis in Qilin. For developers who just want to use pointer analyses provided in Qilin in their own client analyses, please refer to [Qilin-as-a-lib](https://github.com/QilinPTA/qilinpta.github.io/wiki/Qilin-as-a-lib).
+On this page, we discuss how to write a new pointer analysis in Qilin. For developers who just want to use pointer analyses provided in Qilin in their own client analyses, please refer to [Qilin-as-a-lib](Qilin-as-a-lib).
 
 ## The Programming Task
 We want to build a new pointer analysis, named `CollectionsPTA`, that will analyze the methods in all the subclasses of {`java.util.Collection`, `java.util.Dictonary`, `java.util.Map`, `java.util.Arrays`, `java.util.Collections`} context-sensitively under `3OBJ` but all the remaining methods in the program context-insensitively. 
