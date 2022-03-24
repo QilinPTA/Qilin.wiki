@@ -44,7 +44,7 @@ java -cp /home/hedj/Work/QiLinOfficial/artifact/Qilin-1.0-SNAPSHOT.jar driver.Ma
 -pae -pe -clinit=ONFLY -lcs -mh -pta=insens -apppath /home/hedj/example.jar -mainclass Main 
 -jre=/home/hedj/Work/QiLinOfficial/artifact/benchmarks/JREs/jre1.8.0_312/ -se -jimple
 ```
-Please refer to [this link](https://github.com/QiLinPTA/qilinpta.github.io/wiki/Full-list-of-QiLin-options) to understand the meaning of each option.
+Please refer to [this link](Full-list-of-QiLin-options) to understand the meaning of each option.
 
 The `Jimple` files will be generated under the same directory containing `example.jar`. Here is the `Jimple` code for Class `C`:
 ```
