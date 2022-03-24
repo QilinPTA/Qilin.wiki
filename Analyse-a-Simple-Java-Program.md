@@ -35,7 +35,7 @@ class C {
   }
 }
 ```
-[Here](https://github.com/QiLinPTA/qilinpta.github.io/blob/main/example/example01/example.jar) is its `jar` file.
+[Here](https://github.com/QilinPTA/Qilin/blob/main/docs/example/example01/example.jar) is its `jar` file.
 
 # Dump the Jimple files
 The following command can be used to perform context-insensitive pointer analysis for `example.jar` and dump the `Jimple` files (i.e., IRs) of the class files in `example.jar`.
