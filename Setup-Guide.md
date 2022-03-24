@@ -13,7 +13,7 @@ source ./run.sh</pre></code>
 </details>
 
 <details>
-<summary>(2) Build Qilin using <a href="https://github.com/QiLinPTA/qilinpta.github.io/wiki/Try-Qilin-in-Docker">Docker</a> (Ubuntu OS)</summary>
+<summary>(2) Build Qilin using <a href="Try-Qilin-in-Docker">Docker</a> (Ubuntu OS)</summary>
 <pre><code>docker pull hdjay2013/qilin:latest</br>
 docker run -it hdjay2013/qilin:latest /bin/bash </br>
 </code></pre> or
@@ -24,7 +24,7 @@ docker build -t "qilin:latest" . ##(do not forget the dot here)</code></pre>
 
 <details>
 <summary>(3) Set up Qilin in <a href="https://www.jetbrains.com/idea/download/">IntelliJ IDEA</a> </summary> 
-Following <a href="https://github.com/QilinPTA/qilinpta.github.io/wiki/Set-up-the-Debugging-Environment-for-Qilin-in-IntelliJ-IDEA"> here</a>
+Following <a href="Set-up-the-Debugging-Environment-for-Qilin-in-IntelliJ-IDEA"> here</a>
 for setting up the debugging and develop environment for Qilin in IntelliJ-IDEA.
 </details>
 
