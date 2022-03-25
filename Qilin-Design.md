@@ -1,6 +1,6 @@
 ## Qilin's Architecture
 
-![The architecture of Qilin.](https://github.com/QilinPTA/qilinpta.github.io/blob/main/docs/QilinArchitecture.png)
+![The architecture of Qilin.](https://github.com/QilinPTA/Qilin/blob/main/docs/QilinArchitecture.png)
 
 The figure above depicts the architecture of Qilin. Qilin is built on top of [Soot](https://github.com/soot-oss/soot), for supporting fine-grained context-sensitive pointer analysis for Java programs. Its main components are introduced briefly in a top-down manner below.
 
