@@ -17,4 +17,5 @@
 | -pta=Z-<em>k</em>c | ZIPPER-guided <em>k</em>CFA. | https://dl.acm.org/doi/10.1145/3276511 |
 | -pta=Z-<em>k</em>o -cd | The context debloated version of ZIPPER-guided <em>k</em>OBJ. | https://doi.org/10.1109/ASE51524.2021.9678880 |
 | -pta=<em>k</em>o -cd | The context debloated version of <em>k</em>OBJ. | https://doi.org/10.1109/ASE51524.2021.9678880 |
+| -pta=s-<em>k</em>c | SELECTX-guided <em>k</em>CFA. | https://doi.org/10.1007/978-3-030-88806-0_13 |
 
