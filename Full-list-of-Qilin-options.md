@@ -25,7 +25,7 @@
 | -clinit=ONFLY | Specifies the loading mode of `<clinit>` methods. Under the ``ONFLY'' option, the `<clinit>` methods for all the classes in the input program are loaded on the fly. The other options are `FULL` (all classes' clinit methods are considered to be reachable) and `APP` (all application classes' clinit methods are considered to be reachable).     |
 | -mh           | Merges the objects of type `StringBuffer`, `StringBuilder`, or any subtype of `Throwable` per type.      |
 | -lcs          | Analyses the objects of type `StringBuffer`, `StringBuilder`, or any subtype of `Throwable` context-insensitively.      |
-| -pta=insens   | Specifies a particular pointer analysis to be performed. Here, `insens` is the default context-insensitivie pointer analysis. You can also use <em>k</em>o for <em>k</em>OBJ, <em>k</em>c for <em>k</em>CFA, etc. A full list of PTAs supported by QiLin can be found [here](Full-list-of-PTAs).    |
+| -pta=insens   | Specifies a particular pointer analysis to be performed. Here, `insens` is the default context-insensitivie pointer analysis. You can also use <em>k</em>o for <em>k</em>OBJ, <em>k</em>c for <em>k</em>CFA, etc (Note that <em>k</em> should be a small constant like 1, 2, 3, ...). A full list of PTAs supported by QiLin can be found [here](Full-list-of-PTAs).    |
 | -se | Specifies `main()` as the only entry for analysing the input program in a lightweight manner. |
 | -sc | Handles string constants as separate objects without merging them.|
 
