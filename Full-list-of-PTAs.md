@@ -1,3 +1,5 @@
+Note that the symbol <em>k</em> used in the table should be replaced with a concrete small constant like 1 or 2.
+
 | PTA patterns/commands  | Description  | Reference  |
 |---|---|---|
 | -pta=<em>insens</em> | Andersen's context-insensitive analysis | https://link.springer.com/chapter/10.1007/3-540-36579-6_12 |
